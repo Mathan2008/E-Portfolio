@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mathan Sankar R | E-Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #f4f7f6;
+      color: #333;
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+
+    /* Navigation Bar */
+    nav {
+      background-color: #1e293b;
+      padding: 1rem 5%;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    nav .logo {
+      color: #ffffff;
+      font-size: 1.3rem;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1.2rem;
+      flex-wrap: wrap;
+    }
+
+    nav ul li a {
+      color: #cbd5e1;
+      text-decoration: none;
+      font-size: 0.95rem;
+      transition: color 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #38bdf8;
+    }
+
+    /* Home / Hero Section */
+    header {
+      background: linear-gradient(135deg, #0f172a, #1e3a8a);
+      color: #ffffff;
+      text-align: center;
+      padding: 4.5rem 1.5rem;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    header p.subtitle {
+      font-size: 1.15rem;
+      color: #93c5fd;
+      margin-bottom: 1.2rem;
+    }
+
+    header p.intro {
+      max-width: 680px;
+      margin: 0 auto 1.8rem;
+      color: #e2e8f0;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: #38bdf8;
+      color: #0f172a;
+      padding: 0.7rem 1.4rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #7dd3fc;
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 960px;
+      margin: 2rem auto;
+      padding: 0 1.5rem;
+    }
+
+    section {
+      background: #ffffff;
+      padding: 2rem;
+      margin-bottom: 1.8rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    }
+
+    h2 {
+      color: #1e3a8a;
+      border-bottom: 2px solid #e2e8f0;
+      padding-bottom: 0.5rem;
+      margin-bottom: 1.2rem;
+      font-size: 1.5rem;
+    }
+
+    /* Cards & Lists */
+    .edu-item, .project-card, .activity-item {
+      margin-bottom: 1.2rem;
+      padding-left: 1rem;
+      border-left: 3px solid #38bdf8;
+    }
+
+    .edu-item h3, .project-card h3, .activity-item h3 {
+      font-size: 1.1rem;
+      color: #0f172a;
+    }
+
+    .edu-item span {
+      font-size: 0.9rem;
+      color: #64748b;
+    }
+
+    /* Skills Tags */
+    .skills-group {
+      margin-bottom: 1rem;
+    }
+
+    .skills-group h4 {
+      margin-bottom: 0.5rem;
+      color: #334155;
+    }
+
+    .tag {
+      display: inline-block;
+      background-color: #e0f2fe;
+      color: #0369a1;
+      padding: 0.35rem 0.8rem;
+      border-radius: 20px;
+      font-size: 0.9rem;
+      margin: 0.25rem 0.25rem 0.25rem 0;
+      font-weight: 500;
+    }
+
+    /* Certifications List */
+    ul.cert-list {
+      list-style-position: inside;
+      color: #334155;
+    }
+
+    ul.cert-list li {
+      margin-bottom: 0.6rem;
+    }
+
+    /* Contact Grid */
+    .contact-info p {
+      margin-bottom: 0.6rem;
+    }
+
+    .contact-info a {
+      color: #1d4ed8;
+      text-decoration: none;
+    }
+
+    .contact-info a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      background-color: #1e293b;
+      color: #94a3b8;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 600px) {
+      header h1 { font-size: 2rem; }
+      nav { flex-direction: column; gap: 0.6rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#home" class="logo">Mathan Sankar R</a>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About Me</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#activities">Activities</a></li>
+      <li><a href="#contact">Resume &amp; Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- 1. Home Section -->
+  <header id="home">
+    <h1>Mathan Sankar R</h1>
+    <p class="subtitle">First-Year B.E. Computer Science &amp; Engineering Student</p>
+    <p class="intro">
+      Welcome to my e-portfolio. I am a first-year Computer Science and Engineering undergraduate at R.M.D. Engineering College with a strong foundation in C programming, Python, and problem-solving. Explore my page to view my academic journey, technical skills, and projects.
+    </p>
+    <a href="#contact" class="btn">View Resume &amp; Contact</a>
+  </header>
+
+  <div class="container">
+
+    <!-- 2. About Me & Education Section -->
+    <section id="about">
+      <h2>About Me</h2>
+      <p style="margin-bottom: 1.5rem;">
+        I am passionate about building practical software and hardware solutions. My current goal is to strengthen my core programming and analytical abilities and contribute to a forward-thinking organization as a Summer Intern while gaining real-world industry exposure.
+      </p>
+
+      <h3 style="margin-bottom: 1rem; color: #334155;">Education</h3>
+      <div class="edu-item">
+        <h3>B.E. in Computer Science &amp; Engineering</h3>
+        <span>R.M.D. Engineering College, Tiruvallur, Tamil Nadu | First Year</span>
+        <p><strong>Relevant Coursework:</strong> Programming in C, Engineering Mathematics</p>
+      </div>
+      <div class="edu-item">
+        <h3>Class XII (Senior Secondary — State Board)</h3>
+        <span>Bosco Academy, Chennai | 2026</span>
+        <p><strong>Score:</strong> 89.6%</p>
+      </div>
+      <div class="edu-item">
+        <h3>Class X (Secondary — State Board)</h3>
+        <span>Bosco Academy, Chennai | 2024</span>
+        <p><strong>Score:</strong> 94.8%</p>
+      </div>
+    </section>
+
+    <!-- 3. Skills Section -->
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="skills-group">
+        <h4>Programming &amp; Technical Skills</h4>
+        <span class="tag">Python</span>
+        <span class="tag">C Programming</span>
+        <span class="tag">HTML / CSS</span>
+        <span class="tag">SQL</span>
+      </div>
+      <div class="skills-group">
+        <h4>Tools &amp; Platforms</h4>
+        <span class="tag">Git</span>
+        <span class="tag">GitHub</span>
+      </div>
+      <div class="skills-group">
+        <h4>Soft Skills</h4>
+        <span class="tag">Teamwork</span>
+        <span class="tag">Communication</span>
+        <span class="tag">Time Management</span>
+        <span class="tag">Problem-Solving</span>
+      </div>
+      <div class="skills-group">
+        <h4>Languages</h4>
+        <span class="tag">English (Fluent)</span>
+        <span class="tag">Tamil (Native)</span>
+      </div>
+    </section>
+
+    <!-- 4. Projects Section -->
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="project-card">
+        <h3>Pocket NAS (in association with Team Quantech)</h3>
+        <p><strong>Objective:</strong> Designed a compact Network Attached Storage (NAS) solution to improve personal data storage efficiency and accessibility.</p>
+        <p><strong>Details:</strong> Collaborated with Team Quantech to explore practical storage management concepts.</p>
+      </div>
+    </section>
+
+    <!-- 5. Certifications Section -->
+    <section id="certifications">
+      <h2>Certifications &amp; Achievements</h2>
+      <ul class="cert-list">
+        <li><strong>SQL and Relational Database</strong> — CognitiveClass.ai</li>
+        <li><strong>Python Essentials 1</strong> — Cisco Networking Academy</li>
+      </ul>
+    </section>
+
+    <!-- 6. Activities & Learning Section -->
+    <section id="activities">
+      <h2>Academic Engagement &amp; Activities</h2>
+      <div class="activity-item">
+        <h3>Technical Team Collaboration</h3>
+        <p>Working alongside Team Quantech on hardware-software storage efficiency initiatives.</p>
+      </div>
+      <div class="activity-item">
+        <h3>Continuous Technical Learning</h3>
+        <p>Actively completing industry-recognized online certifications in Python and Relational Databases alongside first-year engineering coursework.</p>
+      </div>
+    </section>
+
+    <!-- 7. Resume & Contact Section -->
+    <section id="contact">
+      <h2>Resume &amp; Contact</h2>
+      <div class="contact-info">
+        <p><strong>Location:</strong> Chennai, Tamil Nadu</p>
+        <p><strong>Phone:</strong> +91-9566534021</p>
+        <p><strong>Email:</strong> <a href="mailto:r.mathansankar01@gmail.com">r.mathansankar01@gmail.com</a></p>
+        <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/mathan-sankar-r-3a2315437" target="_blank">linkedin.com/in/mathan-sankar-r-3a2315437</a></p>
+        <br>
+        <a href="resume.pdf" class="btn" download>Download Resume (PDF)</a>
+      </div>
+    </section>
+
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Mathan Sankar R. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
